@@ -1,5 +1,5 @@
 Welcome to the estimations wiki!
 
-[Documentation](https://raw.githubusercontent.com/islegmar/estimations/main/README.md)
+[Documentation](https://github.com/islegmar/estimations#readme)
 
 [Live Demo](https://islegmar.github.io/estimations/)
